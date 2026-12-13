@@ -1,0 +1,47 @@
+# Git metadata
+.git/
+.gitignore
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Data, database volumes & local storage
+data/
+postgres_data/
+mongodb_data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & temp files
+*.log
+logs/
+*.tmp
+*.temp
+
+# Images & documentation artifacts
+graph.png
+langgraph_workflow.jpg
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

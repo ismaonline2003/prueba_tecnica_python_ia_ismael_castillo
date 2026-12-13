@@ -1,0 +1,22 @@
+# LangGraph & Checkpointing
+langgraph>=0.2.60
+langgraph-checkpoint-mongodb>=0.5.1
+pymongo>=4.18.2
+psycopg[binary,pool]>=3.2.4
+
+# LLM & LangChain
+langchain-google-genai>=2.0.8
+langchain-core>=0.3.29
+langchain-community>=0.3.16
+
+# Telegram Bot
+python-telegram-bot[job-queue]>=21.9
+
+# RAG & Tools (Vector search + Web extraction)
+pgvector>=0.3.6
+trafilatura>=2.0.0
+httpx>=0.28.1
+
+# Settings & Utilities
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.1

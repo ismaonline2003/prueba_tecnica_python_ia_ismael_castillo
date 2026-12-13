@@ -1,0 +1,17 @@
+services:
+  promo-generator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kora_promo_generator
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL_ID=${GEMINI_MODEL_ID:-gemini-3.1-flash-image}
+      - GEMINI_IMAGE_SIZE=${GEMINI_IMAGE_SIZE:-1K}
+      - PROMPT_LANGUAGE=${PROMPT_LANGUAGE:-Spanish}
+    volumes:
+      - ./output:/app/output
+
